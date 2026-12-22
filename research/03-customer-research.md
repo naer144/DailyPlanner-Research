@@ -43,7 +43,7 @@ Limits that change how far a claim can travel:
 - Reddit threads in this sample are small. Several were started by people building apps. Those threads are still usable as user language, and they are weaker as demand proof.
 - RevenueCat figures cover subscription apps on RevenueCat’s platform. They are category benchmarks, and they are not specific to daily planners.
 - The JMIR 2024 review covers lifestyle and mental-health apps, not planner apps specifically. It is the strongest abandonment evidence available here, and it is adjacent evidence.
-- Apple’s public review RSS feeds returned no review entries on 2026-12-22, so App Store quotes come from the public listing pages.
+- Apple’s public review RSS feeds were intermittent on 2026-12-22. Early requests returned no review entries, so most App Store quotes come from the public listing pages. A later Productive RSS request did return reviews, and that quote is cited to the RSS URL.
 
 **Anecdotal** means a named person’s review or comment. **More representative** means a study or industry dataset with a stated sample and method. Neither type is a census of planner users.
 
@@ -134,6 +134,9 @@ This is especially sharp when reminders, recurring tasks, or a second routine si
 
 - Fabulous, Google Play, Clare B, 2026-09-10, 135 helpful votes: “Overwhelming amount of ads for the other apps or premium, to the point I'm more stressed and anxious each time I try to use it for a simple routine. … Confused why I'm out $86 after a trial of something I can't use.”  
   https://play.google.com/store/apps/details?id=co.thefabulous.app
+- Productive, App Store RSS, TheRealTyler388, 2025-08-13, 1 star: “But $5 a week is way too expensive. … when everything else on my phone is also already a subscription, I’m paying like $100 a month on my phone plan, plus another $100 a month on all these subscriptions. The funny thing is, were it a one time purchase, I’d pay like $30 total for this app without even having used it yet”  
+  https://itunes.apple.com/us/rss/customerreviews/id=983826477/sortBy=mostRecent/json  
+  The US listing opened the same day shows “Weekly Bundle Premium with FT” at $5.99. The review uses the reviewer’s own “$5 a week” wording.
 - Routinery, Google Play, Orchid Artist233 (Lily), 2026-12-02: “Didn't realize that having the free trial of premium unlocked a lot of features even simple ones I find important like repeating a habit”  
   https://play.google.com/store/apps/details?id=com.alt.goodmorning
 - Structured, App Store, Brianna Srader, 2022-03-24: “I also love the one time purchase option instead of subscription. I HATE subscrition based apps. I'd rather pay once and have it forever.”  
@@ -190,7 +193,7 @@ These are requested in user language. They are not a prioritized roadmap.
 | Reminders only when behind, quiet hours, and per-item control | Water threads and water-app reviews | Repeated anecdote |
 | Persistent or harder-to-miss alerts for meetings only | r/productivity meeting thread | Repeated anecdote in one high-engagement thread |
 | Habits visible beside today’s tasks and calendar | r/ProductivityApps combo-app thread | Repeated request; some users prefer separate best-of-breed apps |
-| Calendar sync, including Google Calendar as well as Apple | Structured and Tiimo discussions | Repeated anecdote |
+| Calendar sync, including Google Calendar as well as Apple | Structured and Tiimo discussions; Tiimo App Store review asking for 2-way Google Calendar sync | Repeated anecdote |
 | Time-since-last-done for chores and hygiene | Tody/Sweepy users; hygiene thread | Repeated in cleaning and ADHD communities |
 | Missed recurring tasks roll to the next day | r/CleaningTips | High-engagement thread |
 | Guided routine playback with timers | Routinery reviews and ADHD posts | Repeated anecdote |
@@ -288,7 +291,7 @@ Several users say they will pay only after the free version already works, or th
 4. **Interval tracking by time since last completion,** including sub-day intervals for hygiene.
 5. **Rollover of unfinished recurring chores.**
 6. **Reminder policy by importance:** silent or batched for low-stakes habits; persistent for meetings and medication.
-7. **Reliable two-way calendar sync,** including Google Calendar for people who do not use Apple Calendar.
+7. **Reliable two-way calendar sync,** including Google Calendar for people who do not use Apple Calendar. Tiimo, App Store, habits are a blessing, 2021-08-24: “What would really make this app spectacular is if it had 2-way sync with Apple Calendar /Google Calendar” and “having to switch between the two constantly can be frustrating.” https://apps.apple.com/us/app/tiimo-to-do-list-planner/id1480220328
 8. **Low-friction logging:** widget, watch, notification action, voice.
 9. **Household sharing without making the personal planner a team tool.**
 10. **A free tier that can run the core daily loop,** especially reminders and recurrence.
@@ -369,7 +372,9 @@ These personas are evidence-based sketches for later strategy. They are not vali
 
 - r/ProductivityApps, u/MonCherie-Mochi, 2026-09-29: “I am willing pay monthly if nessesary, but not over 7$ if possible.” Later: “I could expand my budget if the app fits my needs.”
 - Same thread, u/cognitiveStack, 2026-09-30: “$7/mo is low for something fully integrated.” This is another user’s opinion, not a market price.
-- r/CleaningTips users describe Tody premium as a few dollars to about €10 a year and call it worth paying. Those price memories were not re-checked against the live Tody paywall on 2026-12-22.
+- r/CleaningTips users describe Tody premium as a few dollars to about €10 a year and call it worth paying.
+- **Fact:** Tody’s pricing page, opened 2026-12-22, lists the core cleaning plan as free, Premium at $9.99 billed yearly, and Premium+ household sync at $25 yearly for Duo, $40 for Family, and $80 for Team. https://todyapp.com/pricing
+- **Fact:** Productive’s US App Store listing shows several Premium prices, including a weekly bundle at $5.99, monthly at $10.99, and yearly prices from $19.99 to $79.99. https://apps.apple.com/us/app/productive-habit-tracker/id983826477
 
 ### What the payment evidence does not show
 
@@ -434,6 +439,7 @@ No application development follows from this document.
 | Productivity Google Play cancellations in RevenueCat 2025: 37.1% cost, 32.7% not enough usage | Fact, paying subscribers | RevenueCat 2025 |
 | Productivity is described as highly price-sensitive, with 44% cost-related churn | Fact, category benchmark | RevenueCat 2026 |
 | Todoist Pro is $6.99/month or $59.99/year on the US App Store | Fact, dated snapshot | App Store listing, 2026-12-22 |
+| Tody Premium is $9.99/year; household sync is $25, $40, or $80/year | Fact, dated snapshot | Tody pricing page, 2026-12-22 |
 | Most planner users will pay for an all-in-one app | Hypothesis | Not established |
 | A new all-in-one app will retain better than specialist apps | Hypothesis | Counter-evidence from combo-app skeptics and specialist praise |
 | Sports parents will pay for a personal schedule aggregator | Hypothesis | Workaround evidence exists; payment evidence does not |
@@ -475,6 +481,10 @@ All accessed 2026-12-22 unless a publication date is the relevant date.
 - https://apps.apple.com/us/app/todoist-to-do-list-calendar/id572688855
 - https://apps.apple.com/us/app/ticktick-to-do-list-calendar/id626144601
 - https://apps.apple.com/us/app/tiimo-to-do-list-planner/id1480220328
+- https://apps.apple.com/us/app/tiimo-to-do-list-planner/id1480220328?see-all=reviews
+- https://apps.apple.com/us/app/productive-habit-tracker/id983826477
+- https://itunes.apple.com/us/rss/customerreviews/id=983826477/sortBy=mostRecent/json
+- https://todyapp.com/pricing
 - https://apps.apple.com/us/app/habitica-gamified-taskmanager/id994882113
 - https://apps.apple.com/us/app/fabulous-daily-habit-tracker/id1203637303
 - https://apps.apple.com/us/app/waterminder-water-tracker/id653031147
