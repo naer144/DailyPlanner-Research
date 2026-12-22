@@ -59,7 +59,7 @@ Paid acquisition does not clear a healthy payback in the base case. Base blended
 | --- | --- | --- |
 | `research/01-market-analysis.md` | On `main` | Market boundary, segments, TAM/SAM/SOM, subscription benchmarks, Turkey inflation |
 | `research/02-competitor-analysis.md` | On `main` after PR #3 | Competitor set, US/UK/Germany prices, free-tier gates, review themes |
-| `research/03-customer-research.md` | Present on open PR #2 branch `cursor/customer-discovery-research-6df5`. Absent from `main` at the time of writing | Payment reasons, abandonment, personas. Treated as unmerged secondary research |
+| `research/03-customer-research.md` | On `main` after PR #2. First read from that pull request before the merge | Payment reasons, abandonment, personas. Secondary research, not first-party interviews |
 | `.cursor/skills/startup-financial-model/SKILL.md` | Present | Model method |
 | `.cursor/skills/mobile-product-strategy/SKILL.md` | Present | Beachhead and kill-criteria discipline |
 | `.cursor/skills/app-store-growth/SKILL.md` | Present | Store and acquisition constraints |
@@ -68,7 +68,7 @@ This brief does not rewrite those files.
 
 ### 2.2 Missing information
 
-- `research/03-customer-research.md` is not yet on `main`. Customer findings below are provisional until that brief is merged and reviewed.
+- Customer findings below remain provisional. The brief is on `main`, and it is still secondary research rather than interviews with this product’s users.
 - No first-party retention, conversion, or price-test data exists. Every conversion, churn, and CAC figure in the scenarios is a hypothesis or a category benchmark.
 - Google Play checkout prices were not visible on the public pages reviewed in the competitor brief. This brief does not invent Play prices.
 - Structured, Tiimo, Any.do, and Fabulous list several App Store SKUs. The default paywall price is unknown unless an official web page states one price.
@@ -90,7 +90,7 @@ This brief does not rewrite those files.
 
 ## 3. Methodology
 
-1. Read the market brief, the competitor brief, and the unmerged customer brief.
+1. Read the market brief, the competitor brief, and the customer brief.
 2. Re-opened official pricing pages and App Store listings for the prices used in the recommendation. Competitor-brief prices were reused only where this pass confirmed them or where a new storefront was opened.
 3. Collected Turkey App Store prices, which the competitor brief did not cover.
 4. Took platform fees from Apple and Google pages opened on 2026-12-22.
@@ -520,7 +520,7 @@ Days 1–30:
 
 Days 31–60:
 
-- Interview or survey the retained users and the users who churned. The unmerged customer brief is not a substitute for this.
+- Interview or survey the retained users and the users who churned. The customer brief is not a substitute for this.
 - Test the US annual price at USD 39.99 against one nearby annual price, such as USD 34.99 or USD 44.99. Change one price at a time.
 - Fix reminder failures before adding AI.
 - Start a small Apple Ads search campaign in the US only if day-30 retention is at least in the “worth continuing” band.
@@ -606,7 +606,7 @@ Until those are measured, the right spend is product reliability and a small pri
 7. How many reminder or sync failures appear in the first 1,000 users?
 8. Does calendar connection increase conversion more than unlimited habits?
 9. What AI usage cap keeps cost and privacy acceptable?
-10. Can the unmerged customer brief be reconciled with this beachhead after review?
+10. Does the customer brief still support this beachhead after review?
 
 Assumptions that move the result most: conversion, organic share of acquisition, annual renewal, and whether the US price or the Turkey price dominates the payer mix.
 
@@ -618,7 +618,7 @@ Access date for every source below: 2026-12-22.
 
 1. Market analysis, `research/01-market-analysis.md`, prepared 2026-12-22.
 2. Competitor analysis, `research/02-competitor-analysis.md`, access date 2026-12-22.
-3. Customer discovery draft, `research/03-customer-research.md`, branch `cursor/customer-discovery-research-6df5`, prepared 2026-12-22. Not on `main` when this brief was written.
+3. Customer discovery, `research/03-customer-research.md`, prepared 2026-12-22. On `main` after PR #2.
 4. Todoist pricing help, Pro price update, page updated 13 Nov 2026. https://www.todoist.com/help/account-and-billing/plans/todoist-pro-pricing-update-in-2025-bxBvHZuJZ
 5. TickTick upgrade page. https://ticktick.com/upgrade
 6. Any.do pricing. https://www.any.do/pricing
