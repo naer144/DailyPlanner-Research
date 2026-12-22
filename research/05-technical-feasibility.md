@@ -24,7 +24,7 @@ The product is technically feasible for a small team when the product promise st
 
 **Realistic reminder promise.** A scheduled reminder can alert the user when notification permission is granted and the operating system allows delivery. On iOS, ordinary notifications follow Focus and the mute switch. AlarmKit, available from iOS 26, can override Focus and silent mode after a separate user authorization. On Android, exact alarms need a special permission, repeating alarms are inexact, and alarms are cleared on reboot until the app reschedules them. The app should describe reminders as reliable under those conditions, and describe alarm-grade alerts as a separate opt-in mode.
 
-**Research inputs.** `research/01-market-analysis.md` and `research/02-competitor-analysis.md` are on `main`. `research/03-customer-research.md` was read from branch `cursor/customer-discovery-research-6df5` because that file was not on `main` when this brief was written. Customer research is secondary public evidence, not interviews.
+**Research inputs.** `research/01-market-analysis.md`, `research/02-competitor-analysis.md`, and `research/03-customer-research.md` are on `main`. Customer research is secondary public evidence, not interviews.
 
 ## 2. Technical drivers from existing research
 
@@ -448,7 +448,7 @@ All accessed 2026-12-22.
 
 - `research/01-market-analysis.md` on `main`
 - `research/02-competitor-analysis.md` on `main`
-- `research/03-customer-research.md` on branch `cursor/customer-discovery-research-6df5`, not on `main` at the time of writing
+- `research/03-customer-research.md` on `main`
 
 ### Apple
 
